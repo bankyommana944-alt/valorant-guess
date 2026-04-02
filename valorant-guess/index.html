@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valorant Guess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>เกมทายตัวละคร Valorant</h1>
+
+  <button onclick="startGame()">เริ่มเกม</button>
+
+  <p id="question">กดเริ่มเกมก่อน</p>
+
+  <button onclick="answer('yes')">ใช่</button>
+  <button onclick="answer('no')">ไม่ใช่</button>
+
+  <br><br>
+
+  <input type="text" id="guess" placeholder="พิมพ์ชื่อตัวละคร">
+  <button onclick="guessCharacter()">ทาย</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
